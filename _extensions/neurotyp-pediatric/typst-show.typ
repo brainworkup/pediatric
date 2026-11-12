@@ -16,15 +16,22 @@ $if(papersize)$
 $endif$
 $if(mainfont)$
   font: ("$mainfont$"),
-$endif$
-$if(bodyfont)$
-  body-font: ("$bodyfont$"),
+  body-font: ("$mainfont$"),
 $endif$
 $if(sansfont)$
-  sans-font: ("$sansfont$"),
+  heading-family: ("$sansfont$"),
 $endif$
 $if(fontsize)$
   fontsize: $fontsize$,
+$endif$
+$if(letterhead-variant)$
+  letterhead-variant: "$letterhead-variant$",
+$endif$
+$if(letterhead-name)$
+  letterhead-name: "$letterhead-name$",
+$endif$
+$if(letterhead-title)$
+  letterhead-title: "$letterhead-title$",
 $endif$
 $if(section-numbering)$
   sectionnumbering: "$section-numbering$",

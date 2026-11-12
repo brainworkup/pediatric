@@ -1,6 +1,7 @@
-title: Neurotyp-Pediatric Neuropsychological Report Template using Typst in Quarto
+title:
+  Neurotyp-Pediatric Neuropsychological Report Template using Typst in Quarto
 author: Joey Trampush, PhD
-version: 0.2.0
+version: 0.2.2
 quarto-required: ">=1.4.0"
 contributes:
   formats:
@@ -8,3 +9,5 @@ contributes:
       template-partials:
         - typst-template.typ
         - typst-show.typ
+source: brainworkup/neurotyp-pediatric@2.2
+source-type: github
